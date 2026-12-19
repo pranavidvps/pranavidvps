@@ -21,7 +21,7 @@ testing, data analysis and clear writing, so it carries over to security, data a
 engineering roles too.
 
 - 🎯 **Looking for:** entry-level **SOC / DFIR analyst** roles first; also open to
-  **security analyst**, **Python developer**, **data / ML engineer** and **IT support** roles
+  **security analyst**, **Python developer** and **data / ML engineer** roles
 - 📚 **Currently:** running my Volatility triage tool on MemLabs images and working
   the NIST CFReDS Data Leakage case in Autopsy
 

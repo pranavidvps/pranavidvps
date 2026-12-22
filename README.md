@@ -3,7 +3,7 @@
 
 <p align="center">
   <a href="https://github.com/pranavidvps/forensics-portfolio"><img src="https://img.shields.io/badge/Forensics-portfolio-24292F?style=for-the-badge&logo=github&logoColor=white" alt="Forensics portfolio"></a>
-  <a href="https://github.com/pranavidvps/projects"><img src="https://img.shields.io/badge/ML-SignBridge_AI-24292F?style=for-the-badge&logo=github&logoColor=white" alt="SignBridge AI"></a>
+  <a href="https://github.com/pranavidvps/projects"><img src="https://img.shields.io/badge/Projects-AI_security_%26_ML-24292F?style=for-the-badge&logo=github&logoColor=white" alt="Projects: AI security and ML"></a>
 </p>
 
 ---
@@ -38,11 +38,17 @@ engineering roles too.
 | **Disk forensics (Autopsy)** | NIST CFReDS Data Leakage case: USB, registry, browser and email artifacts → timeline → report | In progress |
 | **Evidence acquisition (FTK Imager)** | Raw + E01 imaging, MD5/SHA-1/SHA-256 verification, chain of custody | In progress |
 
+#### 🛡️ AI security & threat detection
+
+| Project | What it shows | Status |
+|---|---|---|
+| [**Honeytoken monitoring for AI agents**](https://github.com/pranavidvps/projects/tree/main/honeytoken-monitor) | *Team project.* Catches AI agents leaking secrets: planted HMAC-verifiable canary keys, 35 engineered features over email/HTTP/DB tool calls, five classifiers compared. Random Forest reaches **0.95 F1** on synthetic data and **0.91** on real AgentDojo calls. It also documents the 35% false-positive rate on real traffic and a bypass with tampered tokens, plus the strict rule that closes it | Done |
+
 #### 🤟 Applied machine learning & computer vision
 
 | Project | What it shows | Status |
 |---|---|---|
-| [**SignBridge AI**](https://github.com/pranavidvps/projects) | Real-time Indian Sign Language fingerspelling recognition from a webcam. OpenCV + MediaPipe hand landmarks → 127-feature pipeline → classifier, with a learning mode and a continuous transcript mode | Working app |
+| [**SignBridge AI**](https://github.com/pranavidvps/projects/tree/main/signbridge-ai) | Real-time Indian Sign Language fingerspelling recognition from a webcam. OpenCV + MediaPipe hand landmarks → 127-feature pipeline → classifier, with a learning mode and a continuous transcript mode | Working app |
 | ↳ Model benchmarking | Compared Random Forest, SVM, MLP and a PyTorch 1D-CNN; **99.9%** test accuracy on a held-out split. The README spells out that this split is not signer-independent | Done |
 | ↳ LLM coaching | Optional Gemini coach that combines a local per-letter knowledge base with live joint-angle measurements to give specific feedback | Built |
 | ↳ Conditional GAN experiment | Trained a PyTorch cGAN to generate landmark samples and diagnosed why it fails: generated diversity ≈0.015 vs 0.183 for real data | Analysed |
@@ -75,7 +81,8 @@ engineering roles too.
 
 **How I work**
 Evidence integrity & chain of custody · Timeline analysis · Process-tree anomaly hunting ·
-Automated testing · Honest benchmarking & false-positive measurement ·
+Detection engineering & false-positive analysis · Leakage-aware model evaluation ·
+Automated testing ·
 Writing findings non-specialists can act on
 
 ---

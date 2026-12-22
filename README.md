@@ -42,7 +42,7 @@ engineering roles too.
 
 | Project | What it shows | Status |
 |---|---|---|
-| [**Honeytoken monitoring for AI agents**](https://github.com/pranavidvps/projects/tree/main/honeytoken-monitor) | *Team project.* Catches AI agents leaking secrets: planted HMAC-verifiable canary keys, 35 engineered features over email/HTTP/DB tool calls, five classifiers compared. Random Forest reaches **0.95 F1** on synthetic data and **0.91** on real AgentDojo calls. It also documents the 35% false-positive rate on real traffic and a bypass with tampered tokens, plus the strict rule that closes it | Done |
+| [**Honeytoken monitoring for AI agents**](https://github.com/pranavidvps/projects/tree/main/honeytoken-monitor) | *Team project.* Catches AI agents leaking secrets: planted HMAC-verifiable canary keys, 35 engineered features over email/HTTP/DB tool calls, five classifiers compared. Random Forest reaches **0.95 F1** on synthetic data and **0.91** on real AgentDojo calls. It also documents the 35% false-positive rate on real traffic and a bypass with tampered tokens, plus the strict rule that closes it. Ships with a Streamlit dashboard and 23 tests | Done |
 
 #### 🤟 Applied machine learning & computer vision
 
@@ -78,6 +78,8 @@ engineering roles too.
 <img src="https://img.shields.io/badge/MediaPipe-0097A7?style=flat-square&logo=google&logoColor=white" alt="MediaPipe">
 <img src="https://img.shields.io/badge/Gemini_API-8E75B2?style=flat-square&logo=googlegemini&logoColor=white" alt="Gemini API">
 <img src="https://img.shields.io/badge/Matplotlib-11557C?style=flat-square" alt="Matplotlib">
+<img src="https://img.shields.io/badge/Streamlit-FF4B4B?style=flat-square&logo=streamlit&logoColor=white" alt="Streamlit">
+<img src="https://img.shields.io/badge/pytest-0A9EDC?style=flat-square&logo=pytest&logoColor=white" alt="pytest">
 
 **How I work**
 Evidence integrity & chain of custody · Timeline analysis · Process-tree anomaly hunting ·
